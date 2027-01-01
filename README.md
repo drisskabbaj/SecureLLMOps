@@ -1,12 +1,13 @@
 # SecureLLMOps
 
-A self-hosted LLM service that classifies log excerpts.
+Evaluating and running a self-hosted LLM service.
 
-The service, `triage-api`, receives a log excerpt and returns a category, a severity and a one-sentence summary.
+The service, `triage-api`, receives a log excerpt and returns a category, a severity and a one-sentence summary. A release is blocked when the prompt and the model score below a measured threshold.
 
 | Component | Responsibility |
 | --- | --- |
 | FastAPI and Ollama | Classify log excerpts with a model whose digest is checked before it serves |
+| Evaluation gate | Score the prompt and the model against 40 labeled cases |
 
 ## Requirements
 
@@ -36,12 +37,12 @@ The service answers a log excerpt like this:
 
 | Command | Effect |
 | --- | --- |
-| `make test` | Run the service tests with a fake model |
+| `make test` | Run the service and evaluation tests with a fake model |
 
 ## Limits
 
 - The service has no deployment yet.
-- The quality of the answers is not measured yet.
+- The 40 evaluation cases are synthetic, and the prompt was improved while looking at them.
 - One shared token identifies all callers.
 
 [MIT license](LICENSE)

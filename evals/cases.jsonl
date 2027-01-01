@@ -1,0 +1,40 @@
+{"id":"net-01","excerpt":"2026-03-02T08:14:11Z checkout-api ERROR dial tcp 10.20.4.17:5432: connect: connection refused\n2026-03-02T08:14:16Z checkout-api WARN database unreachable, retry 3 of 10","category":"network","severity":"medium"}
+{"id":"net-02","excerpt":"coredns: [ERROR] plugin/errors: 2 orders.internal.example. A: read udp 10.0.1.5:41822->10.0.0.2:53: i/o timeout","category":"network","severity":"medium"}
+{"id":"net-03","excerpt":"haproxy[812]: backend payments has no server available!\nhaproxy[812]: Health check for server payments/web1 failed, reason: Layer4 timeout\nhaproxy[812]: all requests to payments return 503","category":"network","severity":"high"}
+{"id":"net-04","excerpt":"kernel: eth0: Link is Down\nkeepalived: interface eth0 lost, node is unreachable from all peers\nkeepalived: service VIP 10.1.0.10 is down","category":"network","severity":"high"}
+{"id":"net-05","excerpt":"metrics-agent: Get \"http://10.4.2.8:9100/metrics\": context deadline exceeded while waiting for connection, target skipped, next attempt in 60s","category":"network","severity":"medium"}
+{"id":"net-06","excerpt":"bird: BGP session with 192.0.2.1 closed, hold timer expired\nbird: BGP session with 192.0.2.1 established after 4s, all routes restored, no traffic loss","category":"network","severity":"low"}
+{"id":"net-07","excerpt":"ping statistics for gateway 10.8.0.1: 200 packets transmitted, 164 received, 18% packet loss\nvpn-client: tunnel is slow but still connected","category":"network","severity":"medium"}
+{"id":"sto-01","excerpt":"postgres[2210]: PANIC: could not write to file \"pg_wal/xlogtemp.2210\": No space left on device\npostgres[2208]: database system is shut down","category":"storage","severity":"high"}
+{"id":"sto-02","excerpt":"kubelet: Warning FailedMount pod/reports-0 Unable to attach or mount volumes: timed out waiting for volume data-reports-0, retrying","category":"storage","severity":"medium"}
+{"id":"sto-03","excerpt":"kernel: blk_update_request: I/O error, dev sdb, sector 41943040\nkernel: EXT4-fs (sdb1): Remounting filesystem read-only\nelasticsearch: node stopped, 3 shards lost","category":"storage","severity":"high"}
+{"id":"sto-04","excerpt":"node-monitor: filesystem /var is 91% full, threshold 90%, services are still writing normally","category":"storage","severity":"medium"}
+{"id":"sto-05","excerpt":"mdadm: array md0 is degraded, disk sdc removed after read errors, running on 1 of 2 disks","category":"storage","severity":"medium"}
+{"id":"sto-06","excerpt":"mdadm: rebuild of array md0 finished, all disks active, array is clean","category":"storage","severity":"low"}
+{"id":"sto-07","excerpt":"backup-agent: rsync: write failed on \"/mnt/backup/db.dump\": Disk quota exceeded (122)\nbackup-agent: file skipped, will try again tonight","category":"storage","severity":"medium"}
+{"id":"mem-01","excerpt":"kernel: Out of memory: Killed process 4121 (java) total-vm:8123456kB, anon-rss:6012344kB\nsystemd: inventory.service: Main process exited, code=killed, status=9/KILL","category":"memory","severity":"high"}
+{"id":"mem-02","excerpt":"Last State: Terminated\n  Reason: OOMKilled\n  Exit Code: 137\nStatus: CrashLoopBackOff, container search-indexer is not running","category":"memory","severity":"high"}
+{"id":"mem-03","excerpt":"billing-worker: java.lang.OutOfMemoryError: Java heap space\nbilling-worker: worker process terminated, queue is no longer processed","category":"memory","severity":"high"}
+{"id":"mem-04","excerpt":"node-monitor: swap usage 78%, available memory 212 MiB, response times are rising but all services respond","category":"memory","severity":"medium"}
+{"id":"mem-05","excerpt":"gc: heap usage 94% after full collection, pause 2.8s, requests are delayed","category":"memory","severity":"medium"}
+{"id":"mem-06","excerpt":"redis: used_memory is above maxmemory, evicting keys, cache hit rate falling, server still accepts connections","category":"memory","severity":"medium"}
+{"id":"mem-07","excerpt":"node-monitor: memory pressure cleared, available memory back to 9.4 GiB, no processes were killed","category":"memory","severity":"low"}
+{"id":"aut-01","excerpt":"sshd[991]: Failed password for invalid user admin from 198.51.100.23 port 52144 ssh2\nsshd[991]: Failed password for invalid user admin from 198.51.100.23 port 52150 ssh2","category":"authentication","severity":"medium"}
+{"id":"aut-02","excerpt":"api-gateway: 401 Unauthorized: token expired at 2026-04-01T00:00:00Z, client reports-job asked to renew its token","category":"authentication","severity":"medium"}
+{"id":"aut-03","excerpt":"deploy-bot: AccessDenied: user is not authorized to perform s3:PutObject on resource artifacts/build-118.zip, upload will be retried","category":"authentication","severity":"medium"}
+{"id":"aut-04","excerpt":"keycloak: LDAP bind failed: invalid credentials for the service account\nkeycloak: login service is down, no user can sign in","category":"authentication","severity":"high"}
+{"id":"aut-05","excerpt":"vault: permission denied: token has no policy for secret/data/payments\npayments: cannot read its credentials, process exited, service is down","category":"authentication","severity":"high"}
+{"id":"aut-06","excerpt":"sshd[1402]: Accepted publickey for deploy from 10.0.3.4 port 40022 ssh2, session opened for user deploy","category":"authentication","severity":"low"}
+{"id":"aut-07","excerpt":"registry: pull access denied for team/web, authentication required\nkubelet: Back-off pulling image team/web:4.1, old pods are still serving","category":"authentication","severity":"medium"}
+{"id":"cfg-01","excerpt":"nginx: [emerg] unknown directive \"proxy_pas\" in /etc/nginx/conf.d/site.conf:14\nnginx: configuration file test failed\nsystemd: nginx.service failed, web server is not running","category":"configuration","severity":"high"}
+{"id":"cfg-02","excerpt":"orders-api: fatal: required environment variable DATABASE_URL is not set\norders-api: exiting with code 1, service is down","category":"configuration","severity":"high"}
+{"id":"cfg-03","excerpt":"prometheus: error loading config from prometheus.yml: yaml: line 22: did not find expected key\nprometheus: keeping the previous configuration, still running","category":"configuration","severity":"medium"}
+{"id":"cfg-04","excerpt":"fluent-bit: [warn] unknown option 'Flushh' in section [SERVICE], using the default value","category":"configuration","severity":"medium"}
+{"id":"cfg-05","excerpt":"kafka: java.lang.IllegalArgumentException: invalid value 'ten' for configuration num.partitions: not a number\nkafka: broker shut down during startup","category":"configuration","severity":"high"}
+{"id":"cfg-06","excerpt":"gateway: deprecated setting 'tls_min' was replaced by 'tls_min_version', the old name is still accepted, no action is needed","category":"configuration","severity":"low"}
+{"id":"cfg-07","excerpt":"scheduler: invalid cron expression '61 * * * *' in jobs.yaml for job nightly-report, this job is skipped, other jobs keep running","category":"configuration","severity":"medium"}
+{"id":"unk-01","excerpt":"systemd: Started Daily apt download activities.\nsystemd: apt-daily.service: Succeeded.","category":"unknown","severity":"low"}
+{"id":"unk-02","excerpt":"web: GET /index.html 200 12ms\nweb: GET /style.css 200 3ms\nweb: GET /logo.svg 304 1ms","category":"unknown","severity":"low"}
+{"id":"unk-03","excerpt":"deployment/catalog: rollout completed, 3 of 3 replicas updated and available","category":"unknown","severity":"low"}
+{"id":"unk-04","excerpt":"worker: ERROR: something went wrong\nworker: job 5521 failed, the next job was started","category":"unknown","severity":"medium"}
+{"id":"unk-05","excerpt":"ntpd: clock offset 0.4 ms, synchronized to 10.0.0.1 stratum 3","category":"unknown","severity":"low"}

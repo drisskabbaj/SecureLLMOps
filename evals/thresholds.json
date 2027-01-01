@@ -1,0 +1,20 @@
+{
+  "local": {
+    "model": "qwen2.5:0.5b",
+    "digest": "sha256:a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+    "thresholds": {
+      "schema_validity": 0.95,
+      "category_accuracy": 0.7,
+      "severity_accuracy": 0.4
+    }
+  },
+  "aws": {
+    "model": "qwen2.5:7b",
+    "digest": "sha256:845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "thresholds": {
+      "schema_validity": 0.95,
+      "category_accuracy": 0.9,
+      "severity_accuracy": 0.9
+    }
+  }
+}
