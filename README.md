@@ -41,6 +41,10 @@ The first `make eval` downloads the model server image and the model and takes a
 | `make test` | Run the service and evaluation tests with a fake model |
 | `make eval` | Score the current prompt with the local model |
 
+## Model
+
+[Model operations](docs/model-operations.md) has the measured scores.
+
 ## Limits
 
 - The service has no deployment yet.
