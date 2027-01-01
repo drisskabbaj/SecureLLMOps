@@ -10,7 +10,7 @@ The service, `triage-api`, receives a log excerpt and returns a category, a seve
 
 ## Requirements
 
-Python 3.13 with `venv`, Git and GNU Make on Linux x86_64. Docker builds the image.
+Docker, Python 3.13 with `venv`, Git, GNU Make, curl, jq, unzip and xz on Linux x86_64.
 
 **Ubuntu or Debian:** install [Docker Engine](https://docs.docker.com/engine/install/). If your release has no Python 3.13, [uv](https://docs.astral.sh/uv/) can install it with `uv python install 3.13`.
 
@@ -18,7 +18,11 @@ Python 3.13 with `venv`, Git and GNU Make on Linux x86_64. Docker builds the ima
 
 ## Quick start
 
+Install the pinned versions of kind, kubectl, Helm, Terraform, Trivy and ShellCheck into `~/.local/bin`:
+
 ```bash
+bash scripts/install-tools.sh
+export PATH="$HOME/.local/bin:$PATH"
 make test
 ```
 
