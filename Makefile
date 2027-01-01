@@ -3,10 +3,10 @@ PYTHON_BASE ?= python3.13
 VENV ?= $(CURDIR)/.venv
 export PYTHON := $(VENV)/bin/python
 
-.PHONY: help venv test
+.PHONY: help venv test eval
 
 help:
-	@echo "Targets: test"
+	@echo "Targets: test eval"
 
 venv: $(VENV)/.installed
 
@@ -17,3 +17,6 @@ $(VENV)/.installed: app/requirements.txt tests/requirements.txt
 
 test: venv
 	$(PYTHON) -m pytest -q tests
+
+eval: venv
+	bash scripts/eval.sh local

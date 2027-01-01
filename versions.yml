@@ -2,7 +2,8 @@
 {
   "python": "3.13",
   "images": {
-    "python": "3.13-alpine3.25@sha256:2dafa4c95926379dcc636436837cce19e084c7c42cf65f141e011529febca06e"
+    "python": "3.13-alpine3.25@sha256:2dafa4c95926379dcc636436837cce19e084c7c42cf65f141e011529febca06e",
+    "ollama/ollama": "0.40.26@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5"
   },
   "tools": {
     "kind": ["0.33.0", "aee6151561422756b764a4ae28e7f44cda5af5a9eead3cc9985112b1de8d8e0d"],
